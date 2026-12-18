@@ -166,17 +166,16 @@ Example from Project 4:
 
 ## Grading
 
+The proposal and the final project are graded separately:
+
+* **Proposal:** 5% of your overall course grade (graded on completion: submit a complete proposal on Gradescope).
+* **Final project:** 25% of your overall course grade, graded with the rubric below.
+
 <table>
   <tr>
    <td>Requirement
    </td>
    <td>Points
-   </td>
-  </tr>
-  <tr>
-   <td>Proposal submitted
-   </td>
-   <td>100
    </td>
   </tr>
   <tr>
@@ -218,5 +217,5 @@ Example from Project 4:
 </table>
 
 
-Total: 500 points\
+Total: 400 points\
 EC: will make up any missed 100 points
